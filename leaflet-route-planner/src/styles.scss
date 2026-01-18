@@ -1,1 +1,23 @@
 /* You can add global styles to this file, and also import other style files */
+
+/* Simple custom marker styles for divIcon */
+.custom-div-icon .custom-marker {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+.custom-div-icon .custom-marker.red {
+  background: #d9534f;
+}
+.custom-div-icon .custom-marker.green {
+  background: #5cb85c;
+}
+.custom-div-icon .custom-marker.blue {
+  background: #337ab7;
+}
+.custom-div-icon .custom-marker.default {
+  background: #007bff;
+}

@@ -1,0 +1,9 @@
+<div class="marker-context" *ngIf="open" [ngStyle]="{ top: top + 'px', left: left + 'px' }" (click)="$event.stopPropagation()">
+  <div class="menu">
+    <div class="title">Додати метку</div>
+    <ul>
+      <li *ngFor="let m of markerTypes" (click)="pick(m.key)">{{ m.label }}</li>
+    </ul>
+    <button class="close-btn" (click)="close()">Закрити</button>
+  </div>
+</div>

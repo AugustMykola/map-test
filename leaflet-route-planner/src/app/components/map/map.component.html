@@ -1,3 +1,11 @@
+<div class="mode-panel">
+  <button class="mode-btn" (click)="setRouteMode()" [class.active]="isRouteMode()">прокладання маршруту</button>
+  <button class="mode-btn" (click)="setMarkerMode()" [class.active]="isMarkerMode()">встановлення маркерів на
+    карті</button>
+  <button class="mode-btn" (click)="setShowAllMode()" [class.active]="isShowAllMode()">відображення маршрутів і
+    маркерів</button>
+</div>
+
 <div class="map-wrapper">
   <div id="map" class="map-container"></div>
 </div>
